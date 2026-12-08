@@ -108,6 +108,7 @@ Each rated ⭐ to ⭐⭐⭐⭐⭐
 |[Wordtune](https://wordtune.com)            |AI sentence rewriting / AI 句子重写       |⭐⭐⭐⭐⭐|⭐⭐⭐⭐|⭐⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐  |—        |
 |[Anyword](https://anyword.com)              |Predictive AI copywriting / 预测式 AI 文案 |⭐⭐⭐⭐ |⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐  |⭐⭐⭐⭐ |—        |
 |[Article Forge](https://articleforge.com)   |Long-form AI article writer / 长文 AI 写作|⭐⭐⭐⭐ |⭐⭐⭐ |⭐⭐⭐⭐ |⭐⭐⭐  |⭐⭐⭐  |—        |
+|[HumanPen](https://humanpen.net)               |AI humanizer for writers & educators (35 langs + PPTX) / 文稿人性化（35语+PPTX）|⭐⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐⭐⭐|—        |
 
 -----
 

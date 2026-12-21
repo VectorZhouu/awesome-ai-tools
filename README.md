@@ -69,6 +69,7 @@ Each rated ⭐ to ⭐⭐⭐⭐⭐
 |[HuggingChat](https://huggingface.co/chat)|Open-source model chat / 开源模型聊天               |⭐⭐⭐⭐ |⭐⭐⭐⭐ |⭐⭐⭐  |⭐⭐⭐⭐⭐|⭐⭐⭐  |—        |
 |[Pi](https://pi.ai)                       |Personal AI companion / 个人 AI 伴侣              |⭐⭐⭐⭐⭐|⭐⭐⭐  |⭐⭐⭐⭐ |⭐⭐⭐⭐⭐|⭐⭐⭐  |🇨🇳🇰🇵       |
 |[You.com](https://you.com)                |AI search with chat / AI 搜索聊天                 |⭐⭐⭐⭐ |⭐⭐⭐⭐ |⭐⭐⭐⭐ |⭐⭐⭐⭐ |⭐⭐⭐⭐ |🇨🇳        |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - | - | - | - | - |
 
 -----
 

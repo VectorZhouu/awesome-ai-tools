@@ -166,6 +166,7 @@ Each rated ⭐ to ⭐⭐⭐⭐⭐
 |[Invideo AI](https://invideo.io)               |AI video from text prompt / 文本生成视频  |⭐⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐⭐|⭐⭐⭐⭐ |⭐⭐⭐⭐⭐|—        |
 |[Pictory](https://pictory.ai)                  |Article to video AI / 文章转视频         |⭐⭐⭐⭐⭐|⭐⭐⭐  |⭐⭐⭐⭐|⭐⭐⭐  |⭐⭐⭐⭐ |—        |
 |[Wanx (万象)](https://tongyi.aliyun.com/wanxiang)|Alibaba AI video gen / 阿里 AI 视频生成   |⭐⭐⭐⭐ |⭐⭐⭐⭐⭐|⭐⭐⭐⭐|⭐⭐⭐⭐⭐|⭐⭐⭐⭐ |—        |
+|[LobbyClip](https://www.lobbyclip.com/)|Turns two photos into short AI duo videos / 双照片生成AI短视频|Unrated|Unrated|Unrated|Unrated|Unrated|Not verified|
 
 -----
 
